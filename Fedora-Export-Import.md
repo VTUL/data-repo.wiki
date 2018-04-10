@@ -11,7 +11,7 @@ Step2: Transfer the file to Fedora 4 site B
 
 Step3: Import backup file to Fedora 4 site B 
 ```
-> curl -X POST --data-binary "/path/to/backupfile" "http://site-A-ip:8080/rest/fcr:restore"
+> curl -X POST --data-binary "/path/to/backupfile" "http://site-B-ip:8080/rest/fcr:restore"
 ```
 
 Note: If there is an error occured during export, try increase (double) the server memory.
