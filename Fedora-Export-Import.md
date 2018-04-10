@@ -11,6 +11,7 @@ Step2: Transfer the file to Fedora 4 site B
 
 Step3: Import backup file to Fedora 4 site B 
 ```
+> ssh site-B-ip
 > curl -X POST --data-binary "/path/to/backupfile" "http://site-B-ip:8080/rest/fcr:restore"
 ```
 
