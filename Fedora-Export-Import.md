@@ -3,8 +3,8 @@
 Step1: Create backup from Fedora 4 site A
 ```
 > ssh site-A-ip
-> curl -X POST "http://site-A-ip:8080/rest/fcr:backup"
-# Return response: backup folder location. e.g. /private/var/folders/zr/hchc67ln4n19x3wbnw_0nnc40000gn/T/1523312633981-0
+> curl -X POST "http://site-A-ip:8080/rest/fcr:backup" -d yourfolder
+# Return response: backup folder location. e.g. /path/to/backupfile
 ```
 
 Step2: Transfer the file to Fedora 4 site B
